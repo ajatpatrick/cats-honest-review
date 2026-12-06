@@ -1,6 +1,6 @@
 from pathlib import Path
 
-LINE = "Warm lap, reliable chin scratches, but he keeps closing doors like he owns the place. Four stars."
+LINE = "Warm lap, skilled chin-scratcher, but delusional: he closes doors to rooms I own and objects to 3 a.m. kneading."
 
 
 def main() -> None:
